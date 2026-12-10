@@ -157,4 +157,4 @@ require (
 	modernc.org/quickjs v0.18.2 // indirect
 )
 
-replace github.com/goccy/googlesqlite => github.com/sanity-io/googlesqlite v0.0.0-20261021181322-99a0715cbeb5
+replace github.com/goccy/googlesqlite => github.com/sanity-labs/googlesqlite v0.0.0-20261021181322-99a0715cbeb5
